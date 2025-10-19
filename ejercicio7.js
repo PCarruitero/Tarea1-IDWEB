@@ -1,0 +1,14 @@
+let num1=parseFloat(prompt("Ingrese el primer numero: "));
+let num2=parseFloat(prompt("Ingrese el segundo numero: "));
+let suma=num1+num2;
+let resta=num1-num2;
+let mult=num1*num2;
+let div=num1/num2;
+let mod=num1%num2;
+let exp=num1**num2;
+console.log("Suma: "+suma);
+console.log("Resta: "+resta);
+console.log("Multiplicacion: "+mult);
+console.log("Division: "+div);
+console.log("Modulo: "+mod);
+console.log("Exponencial: "+exp);
